@@ -1,0 +1,7 @@
+cffi
+cryptography
+pip
+pycparser
+pycryptodome
+watchdog
+screeninfo
